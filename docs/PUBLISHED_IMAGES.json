@@ -1,0 +1,33 @@
+{
+  "verified_date": "2026-12-07",
+  "verification": "Anonymous registry manifest retrieval and comparison with tested local image IDs",
+  "images": [
+    {
+      "service": "db",
+      "image": "docker.io/3miat/package-tracking-db:submission",
+      "repository_url": "https://hub.docker.com/r/3miat/package-tracking-db",
+      "manifest_digest": "sha256:94e579df6c2ed2f638b55a10702019c57e4918b06554740501c782588ab0de64",
+      "config_digest": "sha256:b428780a6b0a47e78e6d01a8438ecf08bcaee294fc4577940eb1dbf81b23b24d",
+      "public_pull_verified": true,
+      "matches_tested_local_image": true
+    },
+    {
+      "service": "backend",
+      "image": "docker.io/3miat/package-tracking-backend:submission",
+      "repository_url": "https://hub.docker.com/r/3miat/package-tracking-backend",
+      "manifest_digest": "sha256:794cc779a894f9b2a2088acabd9f91135b55d5857c6e92ebbf78380f84ee6310",
+      "config_digest": "sha256:a20cc500c9066d6e5dea98d22b43f59f89d3603828635a333cf5e488b7d70da9",
+      "public_pull_verified": true,
+      "matches_tested_local_image": true
+    },
+    {
+      "service": "frontend",
+      "image": "docker.io/3miat/package-tracking-frontend:submission",
+      "repository_url": "https://hub.docker.com/r/3miat/package-tracking-frontend",
+      "manifest_digest": "sha256:4f0a1296f53de9fc77c8db260e013ad11fb98671f6a25d8d68e267529bf0cf9a",
+      "config_digest": "sha256:7497fd83144f10e8907caac0fbce85aa45b52ed4f7e7ff7c25ac607f6b901e3e",
+      "public_pull_verified": true,
+      "matches_tested_local_image": true
+    }
+  ]
+}

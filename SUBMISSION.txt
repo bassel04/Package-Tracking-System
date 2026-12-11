@@ -1,0 +1,27 @@
+Package Tracking System - University Submission
+TA: Amany
+Group: G1
+Submission name: Amany_G1_[redacted]_[redacted]_[redacted]_[redacted]
+Student IDs:
+[redacted]
+[redacted]
+[redacted]
+[redacted]
+
+GitHub repository: https://github.com/3MIAT/Package-Tracking-System
+Submission branch: integration/final
+Backend: https://github.com/3MIAT/Package-Tracking-System/tree/integration/final/backend
+Frontend: https://github.com/3MIAT/Package-Tracking-System/tree/integration/final/frontend
+
+Start instructions: README.md
+Manual Podman deployment: python scripts/deploy_manual.py
+Compose deployment (Windows): .\deploy.ps1
+Postman collection: docs/Package-Tracking-System.postman_collection.json
+Submission requirement review: docs/SUBMISSION_CHECKLIST.md
+
+Docker Hub images - published and verified on 2026-12-07:
+- https://hub.docker.com/r/3miat/package-tracking-db (tag: submission)
+- https://hub.docker.com/r/3miat/package-tracking-backend (tag: submission)
+- https://hub.docker.com/r/3miat/package-tracking-frontend (tag: submission)
+Evidence: docs/PUBLISHED_IMAGES.json
+
